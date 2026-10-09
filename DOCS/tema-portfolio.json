@@ -1,0 +1,35 @@
+{
+  "name": "Portfolio Escuro",
+  "dataColors": [
+    "#3987e5",
+    "#d95926",
+    "#199e70",
+    "#c98500",
+    "#d55181",
+    "#008300",
+    "#9085e9",
+    "#e66767"
+  ],
+  "background": "#1a1a19",
+  "foreground": "#ffffff",
+  "tableAccent": "#3987e5",
+  "good": "#0ca30c",
+  "neutral": "#fab219",
+  "bad": "#d03b3b",
+  "minimum": "#184f95",
+  "center": "#3987e5",
+  "maximum": "#b7d3f6",
+  "textClasses": {
+    "callout": { "fontFace": "Segoe UI", "fontSize": 28, "color": "#ffffff" },
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#ffffff" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#c3c2b7" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#c3c2b7" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "show": false }]
+      }
+    }
+  }
+}
